@@ -30,7 +30,7 @@ const Login = () => {
 
       login(data);
 
-      navigate("/");
+      navigate("/dashboard");
     } catch (error) {
       alert(
         error.response.data.message
@@ -119,6 +119,8 @@ const Login = () => {
       </div>
     </div>
   );
+
+  
 };
 
 export default Login;

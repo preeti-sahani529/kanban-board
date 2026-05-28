@@ -26,51 +26,119 @@ const Register = () => {
 
       alert("Registration successful");
 
-      navigate("/login");
+      navigate("/");
     } catch (error) {
       alert(error.response.data.message);
     }
   };
 
+  // return (
+  //   <div>
+  //     <h1>Register</h1>
+
+  //     <form onSubmit={handleSubmit}>
+  //       <input
+  //         type="text"
+  //         name="name"
+  //         placeholder="Name"
+  //         onChange={handleChange}
+  //       />
+
+  //       <br />
+  //       <br />
+
+  //       <input
+  //         type="email"
+  //         name="email"
+  //         placeholder="Email"
+  //         onChange={handleChange}
+  //       />
+
+  //       <br />
+  //       <br />
+
+  //       <input
+  //         type="password"
+  //         name="password"
+  //         placeholder="Password"
+  //         onChange={handleChange}
+  //       />
+
+  //       <br />
+  //       <br />
+
+  //       <button type="submit">Register</button>
+  //     </form>
+  //   </div>
+  // );
+
   return (
-    <div>
-      <h1>Register</h1>
+  <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-100 to-indigo-200 px-4">
+    
+    <div className="w-full max-w-md bg-white rounded-3xl shadow-2xl p-8">
 
-      <form onSubmit={handleSubmit}>
-        <input
-          type="text"
-          name="name"
-          placeholder="Name"
-          onChange={handleChange}
-        />
+      <h1 className="text-4xl font-bold text-center text-blue-600 mb-2">
+        Create Account
+      </h1>
 
-        <br />
-        <br />
+      <p className="text-center text-gray-500 mb-8">
+        Register to continue
+      </p>
 
-        <input
-          type="email"
-          name="email"
-          placeholder="Email"
-          onChange={handleChange}
-        />
+      <form onSubmit={handleSubmit} className="space-y-5">
 
-        <br />
-        <br />
+        <div>
+          <label className="block text-gray-700 mb-2 font-medium">
+            Name
+          </label>
 
-        <input
-          type="password"
-          name="password"
-          placeholder="Password"
-          onChange={handleChange}
-        />
+          <input
+            type="text"
+            name="name"
+            placeholder="Enter your name"
+            onChange={handleChange}
+            className="w-full border border-gray-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          />
+        </div>
 
-        <br />
-        <br />
+        <div>
+          <label className="block text-gray-700 mb-2 font-medium">
+            Email
+          </label>
 
-        <button type="submit">Register</button>
+          <input
+            type="email"
+            name="email"
+            placeholder="Enter your email"
+            onChange={handleChange}
+            className="w-full border border-gray-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          />
+        </div>
+
+        <div>
+          <label className="block text-gray-700 mb-2 font-medium">
+            Password
+          </label>
+
+          <input
+            type="password"
+            name="password"
+            placeholder="Enter password"
+            onChange={handleChange}
+            className="w-full border border-gray-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          />
+        </div>
+
+        <button
+          type="submit"
+          className="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-xl font-semibold transition duration-300"
+        >
+          Register
+        </button>
       </form>
     </div>
-  );
+  </div>
+);
 };
 
 export default Register;
